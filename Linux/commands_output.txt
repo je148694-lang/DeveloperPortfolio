@@ -1,0 +1,89 @@
+total 3404
+drwx------ 23 kali kali    4096 Dec  3 11:33 .
+drwxr-xr-x  3 root root    4096 Jun 16 10:30 ..
+-rw-rw-r--  1 kali kali     180 Oct 28 05:40 1.txt
+-rw-rw-r--  1 kali kali    6779 Oct 28 06:45 allsub.txt
+-rw-r--r--  1 kali kali     220 Jun 16 10:30 .bash_logout
+-rw-r--r--  1 kali kali    5614 Oct 28 05:53 .bashrc
+-rw-r--r--  1 kali kali    3526 Jun 16 10:30 .bashrc.original
+drwxrwxr-x 15 kali kali    4096 Oct 31 14:24 .cache
+-rw-rw-r--  1 kali kali     334 Oct 28 08:16 clear_headers.txt
+-rw-rw-r--  1 kali kali     372 Oct 28 08:15 clear_header.txt
+drwxr-xr-x 21 kali kali    4096 Oct 28 06:49 .config
+drwxr-xr-x  2 kali kali    4096 Oct 31 15:13 Desktop
+drwxrwxr-x  8 kali kali    4096 Dec  3 03:06 DeveloperPortfolio
+-rw-r--r--  1 kali kali      35 Sep 22 12:20 .dmrc
+drwxr-xr-x  2 kali kali    4096 Sep 22 12:20 Documents
+drwxr-xr-x  2 kali kali    4096 Oct 28 05:23 Downloads
+-rw-r--r--  1 kali kali   11759 Jun 16 10:30 .face
+lrwxrwxrwx  1 kali root       5 Jun 16 10:30 .face.icon -> .face
+-rw-rw-r--  1 kali kali      57 Dec  3 02:45 .gitconfig
+drwx------  3 kali kali    4096 Sep 22 12:20 .gnupg
+drwxrwxr-x  4 kali kali    4096 Oct 28 05:49 go
+-rw-rw-r--  1 kali kali      33 Oct 31 14:46 hashes
+-rw-------  1 kali kali       0 Sep 22 12:20 .ICEauthority
+-rw-rw-r--  1 kali kali   64762 Oct 28 05:52 index.html
+-rw-rw-r--  1 kali kali   64762 Oct 28 05:54 index.html.1
+-rwxrwxr-x  1 kali kali      28 Oct 28 05:59 install_subzy.sh
+drwxr-xr-x  3 kali kali    4096 Jun 16 10:30 .java
+drwx------  2 kali kali    4096 Oct 31 14:50 .john
+-rw-rw-r--  1 kali kali     440 Oct 28 06:46 live.txt
+drwxr-xr-x  6 kali kali    4096 Oct 28 06:49 .local
+-rw-rw-r--  1 kali kali     334 Oct 28 08:03 --max-time
+drwxrwxr-x  5 kali kali    4096 Oct 26 06:25 .mozilla
+drwxr-xr-x  2 kali kali    4096 Sep 22 12:20 Music
+drwxr-xr-x  2 kali kali    4096 Dec  3 11:40 Pictures
+-rw-r--r--  1 kali kali     807 Jun 16 10:30 .profile
+drwxr-xr-x  2 kali kali    4096 Sep 22 12:20 Projects
+drwxr-xr-x  2 kali kali    4096 Sep 22 12:20 Public
+-rw-r--r--  1 kali kali    2783 Oct 28 06:44 shopifycs.com_subdomains.txt
+-rw-rw-r--  1 kali kali    2920 Oct 28 06:46 sortsub.txt
+drwx------  3 kali kali    4096 Sep 22 12:20 .ssh
+-rw-r--r--  1 root root    1933 Oct 28 05:14 sub1.txt
+-rw-r--r--  1 root root    1140 Oct 28 05:16 sub3.old.txt
+-rw-rw-r--  1 kali kali    2063 Oct 28 06:41 sub3.txt
+-rw-r--r--  1 kali kali 3073988 Oct 28 05:46 subdom.txt
+drwxrwxr-x  2 kali kali    4096 Oct 28 06:07 subzy
+-rw-r--r--  1 kali kali       0 Oct 16 11:39 .sudo_as_admin_successful
+drwxr-xr-x  2 kali kali    4096 Sep 22 12:20 Templates
+-rw-r-----  1 kali kali       5 Dec  3 11:33 .vboxclient-clipboard-tty7-control.pid
+-rw-r-----  1 kali kali       5 Dec  3 11:33 .vboxclient-clipboard-tty7-service.pid
+-rw-r-----  1 kali kali       5 Dec  3 11:33 .vboxclient-draganddrop-tty7-control.pid
+-rw-r-----  1 kali kali       5 Dec  3 11:33 .vboxclient-draganddrop-tty7-service.pid
+-rw-r-----  1 kali kali       5 Dec  3 11:33 .vboxclient-hostversion-tty7-control.pid
+-rw-r-----  1 kali kali       5 Dec  3 11:33 .vboxclient-seamless-tty7-control.pid
+-rw-r-----  1 kali kali       5 Dec  3 11:33 .vboxclient-seamless-tty7-service.pid
+-rw-r-----  1 kali kali       5 Dec  3 11:33 .vboxclient-vmsvga-session-tty7-control.pid
+-rw-r-----  1 kali kali       5 Dec  3 11:33 .vboxclient-vmsvga-session-tty7-service.pid
+drwxr-xr-x  2 kali kali    4096 Sep 22 12:20 Videos
+-rw-rw-r--  1 kali kali     161 Oct 28 05:54 .wget-hsts
+drwxrwxr-x  3 kali kali    4096 Oct 16 12:27 .wpscan
+-rw-------  1 kali kali      49 Dec  3 11:33 .Xauthority
+-rw-------  1 kali kali    4753 Dec  3 11:40 .xsession-errors
+-rw-------  1 kali kali    4772 Dec  3 03:10 .xsession-errors.old
+-rw-r--r--  1 kali kali     336 Jun 16 10:30 .zprofile
+-rw-------  1 kali kali    4644 Dec  3 02:51 .zsh_history
+-rw-r--r--  1 kali kali   10913 Oct 28 06:02 .zshrc
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.4  0.1  25984 15988 ?        Ss   11:32   0:02 /sbin/init splash
+root           2  0.0  0.0      0     0 ?        S    11:32   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        S    11:32   0:00 [pool_workqueue_release]
+root           4  0.0  0.0      0     0 ?        I<   11:32   0:00 [kworker/R-rcu_gp]
+root           5  0.0  0.0      0     0 ?        I<   11:32   0:00 [kworker/R-sync_wq]
+root           6  0.0  0.0      0     0 ?        I<   11:32   0:00 [kworker/R-kvfree_rcu_reclaim]
+root           7  0.0  0.0      0     0 ?        I<   11:32   0:00 [kworker/R-slub_flushwq]
+root           8  0.0  0.0      0     0 ?        I<   11:32   0:00 [kworker/R-netns]
+root          10  0.0  0.0      0     0 ?        I<   11:32   0:00 [kworker/0:0H-events_highpri]
+Filesystem      Size  Used Avail Use% Mounted on
+udev            3.8G     0  3.8G   0% /dev
+tmpfs           795M  972K  794M   1% /run
+/dev/sda1        79G   17G   58G  23% /
+tmpfs           3.9G  4.0K  3.9G   1% /dev/shm
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           3.9G  120K  3.9G   1% /tmp
+KALI            147G   60G   88G  41% /media/sf_KALI
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           795M  108K  795M   1% /run/user/1000
+               total        used        free      shared  buff/cache   available
+Mem:           7.8Gi       935Mi       6.3Gi        15Mi       805Mi       6.8Gi
+Swap:          953Mi          0B       953Mi
