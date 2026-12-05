@@ -1,0 +1,25 @@
+======================================
+       SYSTEM INFORMATION REPORT
+======================================
+Name: Sparsh Suri
+Roll Number: KRMU 2654252
+Date: Thu Dec  3 11:48:17 AM EST 2026
+
+CPU INFORMATION
+--------------------------------------
+CPU(s):                                  3
+Model name:                              AMD Ryzen 7 7445HS w/ Radeon 740M Graphics
+
+MEMORY INFORMATION
+--------------------------------------
+Total Memory: 7.8Gi
+Used Memory: 938Mi
+
+TOP 3 PROCESSES BY CPU USAGE
+--------------------------------------
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+kali       10298  100  0.0   9684  4560 pts/0    R+   11:48   0:00 ps aux --sort=-%cpu
+root         711  3.3  2.2 909180 184948 tty7    Ssl+ 11:32   0:31 /usr/lib/xorg/Xorg :0 -seat seat0 -auth /var/run/lightdm/root/:0 -nolisten tcp vt7 -novtswitch
+kali        1142  0.8  1.7 1600220 143392 ?      Sl   11:33   0:07 xfwm4
+
+Report generated successfully.
